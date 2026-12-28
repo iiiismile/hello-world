@@ -117,7 +117,6 @@ proxy-groups:
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Final.png
   proxies:
   - 🌎 Global-Manual
-  - 🗺️ EUR-Manual
   - 🇺🇸 US-Auto
   - 🇸🇬 SG-Auto
   - 🇭🇰 HK-Auto
@@ -132,18 +131,6 @@ proxy-groups:
   - DIRECT
   url: http://captive.apple.com/hotspot-detect.html
   interval: 300
-- name: 🌎 Global-Manual
-  type: select
-  include-all: true
-  icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Global.png
-- name: 🗺️ EUR-Manual
-  type: select
-  icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Europe_Map.png
-  proxies:
-  - 🇬🇧 UK-Auto
-  - 🇩🇪 DE-Auto
-  - 🇫🇷 FR-Auto
-  - 🇷🇺 RU-Auto
 - name: YouTube
   type: select
   icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/YouTube.png
@@ -153,7 +140,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Netflix
@@ -165,7 +151,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Disney+
@@ -177,7 +162,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Spotify
@@ -189,7 +173,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: TikTok
@@ -201,7 +184,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Twitch
@@ -213,7 +195,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: GPT
@@ -225,7 +206,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Gemini
@@ -237,7 +217,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Claude
@@ -249,7 +228,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Copilot
@@ -261,7 +239,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Grok
@@ -273,7 +250,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Google
@@ -285,7 +261,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: X
@@ -297,7 +272,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Facebook
@@ -309,7 +283,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Instagram
@@ -321,7 +294,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: WhatsApp
@@ -333,7 +305,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Telegram
@@ -345,7 +316,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Github
@@ -357,7 +327,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: Speedtest
@@ -369,7 +338,6 @@ proxy-groups:
   - 🇭🇰 HK-Auto
   - 🇯🇵 JP-Auto
   - 🇹🇼 TW-Auto
-  - 🗺️ EUR-Manual
   - PROXY-Gate
   - DIRECT
 - name: APNs-Fallback
