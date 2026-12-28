@@ -420,38 +420,7 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 600
   tolerance: 50
-- name: 🇬🇧 UK-Auto
-  type: url-test
-  include-all: true
-  icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/United_Kingdom.png
-  filter: (?i)(\[UK\]|^UK$|UK|United Kingdom|Britain|\bUK\b|英国|伦敦)
-  url: http://www.gstatic.com/generate_204
-  interval: 600
-  tolerance: 50
-- name: 🇩🇪 DE-Auto
-  type: url-test
-  include-all: true
-  icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Germany.png
-  filter: (?i)(\[DE\]|^DE$|Germany|Deutschland|\bDE\b|德国|法兰克福)
-  url: http://www.gstatic.com/generate_204
-  interval: 600
-  tolerance: 50
-- name: 🇫🇷 FR-Auto
-  type: url-test
-  include-all: true
-  icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/France.png
-  filter: (?i)(\[FR\]|^FR$|France|\bFR\b|法国|巴黎)
-  url: http://www.gstatic.com/generate_204
-  interval: 600
-  tolerance: 50
-- name: 🇷🇺 RU-Auto
-  type: url-test
-  include-all: true
-  icon: https://fastly.jsdelivr.net/gh/Koolson/Qure/IconSet/Color/Russia.png
-  filter: (?i)(\[RU\]|^RU$|Russia|Russian Federation|\bRU\b|俄罗斯|莫斯科|伯力)
-  url: http://www.gstatic.com/generate_204
-  interval: 600
-  tolerance: 50
+
 
 
 rules:
