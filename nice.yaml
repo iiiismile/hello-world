@@ -4,44 +4,6 @@
 # 文件会连接第三方 DNS，并下载远程规则集与图标；导入前请先阅读完整源码。
 # 基本使用教程
 # ============================================================
-# 1. 添加机场订阅：
-#    找到 proxy-providers → Primary-VPS → url，
-#    将占位内容替换成你的机场订阅链接，例如：
-#      url: https://example.com/xxxx
-#    注意：url: 后面不能写成 `#https://...`，因为 # 会被 YAML 当作注释。
-#
-# 2. 启动后选择总策略：
-#    PROXY-Gate 是主要的总出口策略组。
-#    可以选择 Global-Manual、EUR-Manual、各地区 Auto、DIRECT 等作为整体代理出口。
-#
-# 3. 服务型策略组：
-#    YouTube、Netflix、Disney+、Spotify、TikTok、Twitch、
-#    GPT、Gemini、Claude、Copilot、Grok、Google、X、
-#    Facebook、Instagram、WhatsApp、Telegram、Github、Speedtest
-#    均可单独选择线路。
-#
-# 4. 服务组与 PROXY-Gate 相互独立：
-#    例如可以设置 GPT → 🇺🇸 US-Auto，
-#    Netflix → 🇸🇬 SG-Auto。
-#    此时改变 PROXY-Gate 的选择，不会改变 GPT/Netflix 的选择。
-#
-# 5. Auto 组的含义：
-#    选择某个地区 Auto 后，地区本身固定，
-#    但 Auto 组仍会根据测速结果自动选择该地区的节点。
-#    例如选择 🇺🇸 US-Auto，不代表固定某一台美国节点
-#    而是会选择🇺🇸 US-Auto里的最快节点。
-# 6. 手动固定单个节点：
-#    如果需要固定到某一个具体节点，请进入对应的 Manual 组，
-#    手动选择节点，再让相应的上级策略组使用该 Manual 组。
-#
-# 7. DIRECT：
-#    选择 DIRECT 会让该服务组的流量直连。
-#
-# 8. 配置修改：
-#    本配置中的订阅 URL、策略组选择等属于用户需要自行填写/调整的部分。
-#    不要公开包含个人订阅 Token 的配置文件。
-#
-# ============================================================
 # 以下为正式配置
 # ============================================================
 
